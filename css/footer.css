@@ -1,0 +1,71 @@
+/* ==== FOOTER ==== */
+footer {
+  background: #f8f9fa; /* xám nhạt */
+  padding-top: 40px;
+  padding-bottom: 20px;
+  margin-top: 50px;
+  border-top: 1px solid #ddd;
+  color: #333;
+}
+
+footer h6 {
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #444;
+}
+
+footer a {
+  text-decoration: none;
+  color: #555;
+}
+
+footer a:hover {
+  color: #e91e63;
+}
+
+.social-icons a {
+  margin-left: 15px;
+  color: #555;
+  font-size: 18px;
+  transition: color 0.3s;
+}
+
+.social-icons a:hover {
+  color: #e91e63;
+}
+
+/* Footer decor icons */
+.footer-decor {
+  position: relative;
+}
+.footer-decor .icon {
+  position: absolute;
+  width: 30px;
+  height: 30px;
+}
+.icon1 {
+  left: 50px;
+  top: 10px;
+}
+.icon2 {
+  right: 100px;
+  bottom: 20px;
+}
+.icon3 {
+  left: 200px;
+  bottom: 5px;
+}
+html, body {
+  height: 100%;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1; /* phần nội dung chiếm khoảng trống */
+}
+
+footer {
+  margin-top: auto; /* đẩy footer xuống đáy */
+}

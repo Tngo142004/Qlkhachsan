@@ -1,0 +1,8 @@
+  body{margin:0;min-height:100vh;display:flex;font-family:Arial, sans-serif}
+    .sidebar{width:240px;background:#0d6efd;color:#fff;display:flex;flex-direction:column}
+    .sidebar h2{margin:0;padding:16px 20px;border-bottom:1px solid rgba(255,255,255,.25);font-size:18px}
+    .sidebar a{color:#fff;text-decoration:none;padding:12px 20px;display:block}
+    .sidebar a:hover{background:rgba(0,0,0,.15)}
+    .content{flex:1;padding:20px;overflow:auto}
+    .logout{margin-top:auto;background:#dc3545;text-align:center}
+    .logout:hover{background:#bb2d3b}

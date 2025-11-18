@@ -1,0 +1,211 @@
+/* ==== RESET + TOÀN CỤC ==== */
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: #f9f9f9;
+}
+
+/* ==== BANNER ==== */
+.banner {
+  background: url('../uploads/bannner1.jpg') no-repeat center center;
+  background-size: cover;
+  height: 500px;
+  position: relative;
+  color: white;
+}
+.banner-overlay {
+  background-color: rgba(0, 0, 0, 0.45);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  padding: 0 1rem;
+}
+
+/* ==== FORM TÌM PHÒNG ==== */
+.search-form {
+  max-width: 960px;
+  margin: 2rem auto 0 auto;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 10px;
+  padding: 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.search-form input,
+.search-form select {
+  width: 100%;
+}
+.search-form .btn {
+  background-color: #FF9900;
+  color: #fff;
+  padding: 0.75rem 1.5rem;
+}
+@media (min-width: 768px) {
+  .search-form > div {
+    flex: 1;
+  }
+}
+
+
+/* ==== ĐƠN ĐẶT PHÒNG ==== */
+.booking-table {
+  max-width: 1000px;
+  margin: 40px auto;
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+}
+.booking-table h3 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #2c3e50;
+  font-weight: 600;
+}
+.table thead {
+  background-color: #f8f9fa;
+}
+.table th,
+.table td {
+  text-align: center;
+  vertical-align: middle;
+  font-weight: 500;
+}
+.status-pending {
+  color: orange;
+}
+.status-approved {
+  color: green;
+}
+.status-rejected {
+  color: red;
+}
+
+
+/* ==== TRANG XÁC NHẬN ĐẶT ==== */
+.booking-container {
+  max-width: 700px;
+  margin: 50px auto;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 30px;
+}
+.booking-container h3 {
+  margin-bottom: 25px;
+  font-weight: 600;
+  color: #2c3e50;
+}
+.info-label {
+  font-weight: 500;
+  color: #34495e;
+}
+hr {
+  margin: 20px 0;
+}
+.btn-success {
+  width: 100%;
+  font-size: 16px;
+  padding: 12px;
+}
+
+/* ==== SIDEBAR ==== */
+#sidebar-wrapper {
+  width: 250px;
+  min-height: 100vh;
+}
+#sidebar-wrapper .nav-link {
+  color: #ffffff !important;
+  padding: 10px 15px;
+  border-left: 4px solid transparent;
+  transition: all 0.3s ease;
+}
+#sidebar-wrapper .nav-link:hover {
+  color: #ffc107 !important;
+  border-left: 4px solid #ffc107;
+  background-color: #0056b3;
+}
+#sidebar-wrapper .nav-link i {
+  color: #ffffff !important;
+  transition: color 0.3s ease;
+}
+#sidebar-wrapper .nav-link:hover i {
+  color: #ffc107 !important;
+}
+#sidebar-wrapper .nav-link.active {
+  color: #ffc107 !important;
+  border-left: 4px solid #ffc107;
+  background-color: #004a99;
+}
+
+/* ==== NỘI DUNG CHÍNH ==== */
+#page-content-wrapper {
+  flex: 1;
+  padding: 30px;
+}
+.form-container {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  padding: 30px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+
+/* ==== PROFILE ==== */
+.profile-box {
+  text-align: center;
+  margin-bottom: 20px;
+}
+.profile-box img {
+  border-radius: 50%;
+  width: 70px;
+  height: 70px;
+}
+.card-img-top {
+    height: 220px;          /* cố định chiều cao ảnh */
+    object-fit: cover;      /* cắt ảnh cho vừa khung mà không méo */
+    border-top-left-radius: 0.5rem;
+    border-top-right-radius: 0.5rem;
+}
+.card {
+    border-radius: 0.75rem;
+    overflow: hidden;
+}
+
+/* ==== CUSTOM HOVER ==== */
+.custom-hover {
+  color: white;
+  transition: 0.3s;
+}
+.custom-hover:hover {
+  background-color: #198754;
+  color: white;
+}
+.btn-book {
+  display: inline-block;
+  background-color: #ffc107; /* vàng */
+  color: #000;
+  font-weight: bold;
+  text-align: center;
+  padding: 10px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.btn-book:hover {
+  background-color: #f8bbd0; /* hồng nhạt */
+  color: #000;
+}
+
+/* ==== FOOTER ==== */

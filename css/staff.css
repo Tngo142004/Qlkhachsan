@@ -1,0 +1,78 @@
+body {
+    background: #f5f7fa;
+    font-family: Arial, sans-serif;
+}
+
+/* Header trên cùng */
+.header {
+    background: linear-gradient(90deg, #007bff, #00c6ff);
+    color: white;
+    padding: 15px;
+    text-align: right;
+    font-weight: bold;
+}
+
+/* Nội dung chính */
+.content {
+    padding: 30px;
+}
+
+/* Tiêu đề bảng */
+.table-title {
+    margin-bottom: 15px;
+    color: #333;
+    font-size: 26px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Bảng */
+table {
+    width: 100%;
+    border-collapse: collapse; /* gộp viền */
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+}
+
+/* Ô trong bảng */
+table th, table td {
+    border: 1px solid #444; /* viền rõ */
+    text-align: center;
+    vertical-align: middle;
+    padding: 10px;
+}
+
+/* Header bảng */
+th {
+    background: #007bff;
+    color: white;
+    font-weight: bold;
+}
+
+/* Nút duyệt */
+.btn-approve {
+    background: #28a745;
+    color: white;
+    padding: 5px 12px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.2s;
+}
+.btn-approve:hover {
+    background: #218838;
+}
+
+/* Nút từ chối */
+.btn-reject {
+    background: #dc3545;
+    color: white;
+    padding: 5px 12px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.2s;
+}
+.btn-reject:hover {
+    background: #c82333;
+}
